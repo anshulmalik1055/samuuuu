@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+  <title>✨ A Letter in the Stars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars-bg" id="starsBg"></div>
+  <div class="moon-glow"></div>
+  
+  <main id="app" class="screens-container">
+
+    <!-- SCREEN 1 – NIGHT SKY WELCOME -->
+    <section id="screen1" class="screen active" data-screen="1">
+      <div class="welcome-content">
+        <div class="shooting-star" id="shootingStar"></div>
+        <div class="welcome-text">
+          <p class="tiny-text">✨ Every star in the sky... ✨</p>
+          
+          <h1 class="main-title">
+            For You, <br />
+            <span class="big-name">SAMUUU</span>
+          </h1>
+          
+          <p class="sub-text">"Some stars shine brighter than others..."</p>
+          <p class="name-reveal highlight-line">
+            But you are the brightest of them all. ✨
+          </p>
+          
+          <button class="btn-starlight" id="startMusicBtn">Read the Letter 📜</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2 – OLD LETTER -->
+    <section id="screen2" class="screen" data-screen="2">
+      <div class="letter-container">
+        <div class="wax-seal">💌</div>
+        <div class="old-paper folded" id="oldPaper">
+          <div class="fold-line fold-1"></div>
+          <div class="fold-line fold-2"></div>
+          <div class="fold-line fold-3"></div>
+          <div class="paper-content-wrapper">
+            <div class="paper-content" id="paperContent">
+              <h3>My Dearest <span>SAMUUU</span>,</h3>
+              <p>There are moments in life that take your breath away...</p>
+              <p>And then there are people who make every moment worth living.</p>
+              <p>You, my dear, are that person.</p>
+              <p class="signature">Always & Forever,<br/><span>Your's Anshul</span></p>
+            </div>
+          </div>
+        </div>
+        <p class="fold-hint">👆 Tap to unfold the letter</p>
+        <button class="btn-starlight" id="unfoldBtn">✨ Unfold the Letter ✨</button>
+        <button class="btn-starlight" id="nextFromLetter" style="display:none;" data-next="3">Continue the Journey 🌙</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 3 – CANDLELIGHT -->
+    <section id="screen3" class="screen" data-screen="3">
+      <div class="candlelight-container">
+        <div class="candles-scene">
+          <div class="candle-item">
+            <div class="candle-body"></div>
+            <div class="candle-flame"></div>
+            <div class="candle-glow"></div>
+          </div>
+          <div class="candle-item center-candle">
+            <div class="candle-body"></div>
+            <div class="candle-flame"></div>
+            <div class="candle-glow"></div>
+          </div>
+          <div class="candle-item">
+            <div class="candle-body"></div>
+            <div class="candle-flame"></div>
+            <div class="candle-glow"></div>
+          </div>
+        </div>
+        <div class="candle-message">
+          <p>"In the quiet glow of candlelight,</p>
+          <p>I want you to know...</p>
+          <p class="highlight">You are my favorite person."</p>
+        </div>
+        <button class="btn-starlight" data-next="4">One Last Surprise 💫</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 4 – FINALE -->
+    <section id="screen4" class="screen" data-screen="4">
+      <div class="finale-container">
+        <div class="finale-content">
+          <div class="shooting-star-burst" id="starBurst"></div>
+          <h2 class="finale-title">✨ A Wish Upon a Star ✨</h2>
+          <div class="finale-message" id="finaleMessage">
+            <p>May you always find</p>
+            <p>happiness in the little things,</p>
+            <p>love in unexpected places,</p>
+            <p>and magic in every moment.</p>
+            <p class="finale-signature">— With all my heart, <span>Your's Anshul</span></p>
+          </div>
+          <div class="floating-stars" id="floatingStars"></div>
+          <button id="replayBtn" class="btn-starlight">Watch Again 🌙</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="confettiContainer" class="confetti-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>
